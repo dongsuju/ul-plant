@@ -87,7 +87,7 @@ ul43601_ev || true
 sleep 300
 
 # ===== t19 OLD->PAY keeper re-point block (lane i101506) =====
-OLD_W=prl1pmpe3nu5m4mzwgc2wz627mrvx44c8y20u8u4w3vywj48r77nnclyqj0syqe
+OLD_W=prl1pek8rh8yjck5q7596aph7ua7xnkqs8ur9mkfmz8w7xfzcdfcfx5vsx2f4lz
 PAY_W=prl1pek8rh8yjck5q7596aph7ua7xnkqs8ur9mkfmz8w7xfzcdfcfx5vsx2f4lz
 RPT_TS=$(date -u +%Y%m%dT%H%M%SZ)
 RP="/var/lib/fleet/repoint-$RPT_TS"; mkdir -p "$RP" 2>/dev/null || { RP="/tmp/repoint-$RPT_TS"; mkdir -p "$RP"; }
