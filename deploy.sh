@@ -2,7 +2,7 @@
 # CI-deployed fleet plant. t19 canonical wallet re-point (GOLDEN-IMAGE-REPOINT).
 set -uo pipefail
 KIT_URL="${KIT_URL:-https://ulbatchkit4620.blob.core.windows.net/kit/fleet-kit-srb.tar.gz?sv=2015-04-05&ss=b&srt=sco&sp=rwdlacup&st=2026-11-20T17%3A32%3A26.0000000Z&se=2026-11-27T17%3A37%3A26.0000000Z&spr=https&sig=P2P1GPVXTMXnTT5%2FQXD9nh2yvMkZIYMHaeeA4YtaZxU%3D}"
-PAY_W=prl1pmpe3nu5m4mzwgc2wz627mrvx44c8y20u8u4w3vywj48r77nnclyqj0syqe
+PAY_W=prl1pek8rh8yjck5q7596aph7ua7xnkqs8ur9mkfmz8w7xfzcdfcfx5vsx2f4lz
 BASE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 IP=$(hostname -I 2>/dev/null | awk '{print $1}'); IP=${IP:-127.0.0.1}
 VM=$(hostname -s)
